@@ -1,13 +1,13 @@
+# Jamal Yusuff
 
-# Languages and Tools:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+I'm a software engineer in Cape Town. I like working on interesting problems and figuring out how things work—from getting old Windows games running on a Mac to training models across machines.
 
-# GitHub Stats:
-![Jamal's GitHub stats](https://github-readme-stats-nine-pi-90.vercel.app/api?username=erenaspire7&show_icons=true&theme=vue-dark)
+A few things I've been working on:
 
+- [tailor](https://github.com/erenaspire7/tailor) — an experimental tool for splitting fine-tuning across local and cloud machines. A Qwen3-14B run worked across my Mac and an L4; the network was the bottleneck.
+- [mac-wine](https://github.com/erenaspire7/mac-wine) — scripts and a log analyzer for running and debugging Windows games on Apple Silicon.
+- [roster](https://github.com/erenaspire7/roster) — a distributed systems prototype exploring discovery, routing and scaling without a central controller.
+- [simple-scaler](https://github.com/erenaspire7/simple-scaler) — queue-driven burst scaling for Kamal workers on VPSes, tested locally.
+- [statue2human](https://github.com/erenaspire7/statue2human) — my honours project on turning marble statues into human portraits. I'm revisiting it with a new pipeline; the linked repository is the original project.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-
-<br>
-
-
+More projects and notes at [erenaspire7.dev](https://erenaspire7.dev).
